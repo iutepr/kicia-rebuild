@@ -1,6 +1,6 @@
 -- kicia_loader.lua — fetch, validate, compile, run
 -- Guarded wrapper around kicia_full.lua. Catches a 404 page, a BOM, and a runtime error.
-local URL = "https://raw.githubusercontent.com/<you>/<repo>/refs/heads/main/kicia_full.lua"
+local URL = "https://raw.githubusercontent.com/iutepr/kicia-rebuild/refs/heads/main/kicia_full.lua"
 
 local ok, src = pcall(game.HttpGet, game, URL, true)
 if not ok or type(src) ~= "string" or #src < 100 then
