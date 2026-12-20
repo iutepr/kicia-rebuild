@@ -1391,8 +1391,7 @@ local function closeMenu()
     if popup then popup:Destroy() popup=nil end
 end
 local function beginDrag(obj,fn)
-    obj.Input
-    Began:Connect(function(e)
+    obj.InputBegan:Connect(function(e)
         local touch=e.UserInputType==Enum.UserInputType.Touch
         if touch or e.UserInputType==Enum.UserInputType.MouseButton1 then
             closeMenu()
